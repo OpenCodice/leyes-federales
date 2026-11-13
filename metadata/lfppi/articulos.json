@@ -4,8 +4,8 @@
   "sigla": "LFPPI",
   "tipo": "ley",
   "fuente": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf",
-  "version": "2026-04-03",
-  "num_articulos": 421,
+  "version": "2026-11-13",
+  "num_articulos": 427,
   "articulos": [
     {
       "clave": "001",
@@ -99,11 +99,12 @@
       "epigrafe": "",
       "contexto": "Disposiciones Generales · Disposiciones Preliminares",
       "derogado": false,
-      "ultima_reforma": "2026-04-03",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 3,
       "reformas": [
         "2026-01-15",
-        "2026-04-03"
+        "2026-04-03",
+        "2026-11-13"
       ],
       "archivo": "lfppi/005.md"
     },
@@ -7902,10 +7903,11 @@
       "epigrafe": "",
       "contexto": "De las Infracciones, Sanciones Administrativas y Delitos · De los Delitos",
       "derogado": false,
-      "ultima_reforma": "2026-04-03",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 2,
       "reformas": [
-        "2026-04-03"
+        "2026-04-03",
+        "2026-11-13"
       ],
       "archivo": "lfppi/402.md"
     },
@@ -7928,6 +7930,26 @@
       "archivo": "lfppi/403.md"
     },
     {
+      "clave": "403-bis",
+      "articulo": 403,
+      "letra": "",
+      "ordinal": "Bis",
+      "etiqueta": "Artículo 403 Bis",
+      "cita": "Artículo 403 Bis LFPPI",
+      "titulo": "TÍTULO SÉPTIMO. De las Infracciones, Sanciones Administrativas y Delitos",
+      "capitulo": "Capítulo II. De los Delitos",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De las Infracciones, Sanciones Administrativas y Delitos · De los Delitos",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "lfppi/403-bis.md"
+    },
+    {
       "clave": "404",
       "articulo": 404,
       "letra": "",
@@ -7940,10 +7962,11 @@
       "epigrafe": "",
       "contexto": "De las Infracciones, Sanciones Administrativas y Delitos · De los Delitos",
       "derogado": false,
-      "ultima_reforma": "2026-04-03",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 2,
       "reformas": [
-        "2026-04-03"
+        "2026-04-03",
+        "2026-11-13"
       ],
       "archivo": "lfppi/404.md"
     },
@@ -7960,9 +7983,11 @@
       "epigrafe": "",
       "contexto": "De las Infracciones, Sanciones Administrativas y Delitos · De los Delitos",
       "derogado": false,
-      "ultima_reforma": null,
-      "num_reformas": 0,
-      "reformas": [],
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
       "archivo": "lfppi/405.md"
     },
     {
@@ -7978,12 +8003,113 @@
       "epigrafe": "",
       "contexto": "De las Infracciones, Sanciones Administrativas y Delitos · De los Delitos",
       "derogado": false,
-      "ultima_reforma": "2026-04-03",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 2,
       "reformas": [
-        "2026-04-03"
+        "2026-04-03",
+        "2026-11-13"
       ],
       "archivo": "lfppi/406.md"
+    },
+    {
+      "clave": "406-bis",
+      "articulo": 406,
+      "letra": "",
+      "ordinal": "Bis",
+      "etiqueta": "Artículo 406 Bis",
+      "cita": "Artículo 406 Bis LFPPI",
+      "titulo": "TÍTULO SÉPTIMO. De las Infracciones, Sanciones Administrativas y Delitos",
+      "capitulo": "Capítulo II. De los Delitos",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De las Infracciones, Sanciones Administrativas y Delitos · De los Delitos",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "lfppi/406-bis.md"
+    },
+    {
+      "clave": "406-ter",
+      "articulo": 406,
+      "letra": "",
+      "ordinal": "Ter",
+      "etiqueta": "Artículo 406 Ter",
+      "cita": "Artículo 406 Ter LFPPI",
+      "titulo": "TÍTULO SÉPTIMO. De las Infracciones, Sanciones Administrativas y Delitos",
+      "capitulo": "Capítulo II. De los Delitos",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De las Infracciones, Sanciones Administrativas y Delitos · De los Delitos",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "lfppi/406-ter.md"
+    },
+    {
+      "clave": "406-quater",
+      "articulo": 406,
+      "letra": "",
+      "ordinal": "Quáter",
+      "etiqueta": "Artículo 406 Quáter",
+      "cita": "Artículo 406 Quáter LFPPI",
+      "titulo": "TÍTULO SÉPTIMO. De las Infracciones, Sanciones Administrativas y Delitos",
+      "capitulo": "Capítulo II. De los Delitos",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De las Infracciones, Sanciones Administrativas y Delitos · De los Delitos",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "lfppi/406-quater.md"
+    },
+    {
+      "clave": "406-quinquies",
+      "articulo": 406,
+      "letra": "",
+      "ordinal": "Quinquies",
+      "etiqueta": "Artículo 406 Quinquies",
+      "cita": "Artículo 406 Quinquies LFPPI",
+      "titulo": "TÍTULO SÉPTIMO. De las Infracciones, Sanciones Administrativas y Delitos",
+      "capitulo": "Capítulo II. De los Delitos",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De las Infracciones, Sanciones Administrativas y Delitos · De los Delitos",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "lfppi/406-quinquies.md"
+    },
+    {
+      "clave": "406-sexies",
+      "articulo": 406,
+      "letra": "",
+      "ordinal": "Sexies",
+      "etiqueta": "Artículo 406 Sexies",
+      "cita": "Artículo 406 Sexies LFPPI",
+      "titulo": "TÍTULO SÉPTIMO. De las Infracciones, Sanciones Administrativas y Delitos",
+      "capitulo": "Capítulo II. De los Delitos",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De las Infracciones, Sanciones Administrativas y Delitos · De los Delitos",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "lfppi/406-sexies.md"
     },
     {
       "clave": "407",

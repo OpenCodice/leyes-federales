@@ -4,8 +4,8 @@
   "sigla": "CPF",
   "tipo": "ley",
   "fuente": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf",
-  "version": "2026-03-13",
-  "num_articulos": 556,
+  "version": "2026-11-13",
+  "num_articulos": 563,
   "articulos": [
     {
       "clave": "001",
@@ -241,13 +241,14 @@
       "epigrafe": "",
       "contexto": "Responsabilidad Penal · Reglas generales sobre delitos y responsabilidad",
       "derogado": false,
-      "ultima_reforma": "2025-11-28",
-      "num_reformas": 4,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 5,
       "reformas": [
         "2016-06-17",
         "2018-06-01",
         "2019-11-08",
-        "2025-11-28"
+        "2025-11-28",
+        "2026-11-13"
       ],
       "archivo": "cpf/011-bis.md"
     },
@@ -11402,17 +11403,18 @@
       "etiqueta": "Artículo 424.",
       "cita": "Artículo 424. CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO I. Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "derogado": false,
-      "ultima_reforma": "1999-05-17",
-      "num_reformas": 3,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 4,
       "reformas": [
         "1996-12-24",
         "1997-05-19",
-        "1999-05-17"
+        "1999-05-17",
+        "2026-11-13"
       ],
       "archivo": "cpf/424.md"
     },
@@ -11424,16 +11426,17 @@
       "etiqueta": "Artículo 424 Bis",
       "cita": "Artículo 424 Bis CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO I. Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "derogado": false,
-      "ultima_reforma": "2020-07-01",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 3,
       "reformas": [
         "1999-05-17",
-        "2020-07-01"
+        "2020-07-01",
+        "2026-11-13"
       ],
       "archivo": "cpf/424-bis.md"
     },
@@ -11445,17 +11448,38 @@
       "etiqueta": "Artículo 424 Ter",
       "cita": "Artículo 424 Ter CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO I. Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "derogado": false,
-      "ultima_reforma": "1999-05-17",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 2,
       "reformas": [
-        "1999-05-17"
+        "1999-05-17",
+        "2026-11-13"
       ],
       "archivo": "cpf/424-ter.md"
+    },
+    {
+      "clave": "424-quater",
+      "articulo": 424,
+      "letra": "",
+      "ordinal": "Quáter",
+      "etiqueta": "Artículo 424 Quáter",
+      "cita": "Artículo 424 Quáter CPF",
+      "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
+      "capitulo": "CAPITULO I. Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "cpf/424-quater.md"
     },
     {
       "clave": "425",
@@ -11465,15 +11489,16 @@
       "etiqueta": "Artículo 425.",
       "cita": "Artículo 425. CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO I. Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "derogado": false,
-      "ultima_reforma": "1996-12-24",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 2,
       "reformas": [
-        "1996-12-24"
+        "1996-12-24",
+        "2026-11-13"
       ],
       "archivo": "cpf/425.md"
     },
@@ -11485,16 +11510,17 @@
       "etiqueta": "Artículo 426.",
       "cita": "Artículo 426. CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO I. Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "derogado": false,
-      "ultima_reforma": "2020-07-01",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 3,
       "reformas": [
         "1996-12-24",
-        "2020-07-01"
+        "2020-07-01",
+        "2026-11-13"
       ],
       "archivo": "cpf/426.md"
     },
@@ -11506,15 +11532,16 @@
       "etiqueta": "Artículo 427.",
       "cita": "Artículo 427. CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO I. Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "derogado": false,
-      "ultima_reforma": "1996-12-24",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 2,
       "reformas": [
-        "1996-12-24"
+        "1996-12-24",
+        "2026-11-13"
       ],
       "archivo": "cpf/427.md"
     },
@@ -11526,15 +11553,16 @@
       "etiqueta": "Artículo 427 Bis",
       "cita": "Artículo 427 Bis CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO I. Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "derogado": false,
-      "ultima_reforma": "2020-07-01",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 2,
       "reformas": [
-        "2020-07-01"
+        "2020-07-01",
+        "2026-11-13"
       ],
       "archivo": "cpf/427-bis.md"
     },
@@ -11546,15 +11574,16 @@
       "etiqueta": "Artículo 427 Ter",
       "cita": "Artículo 427 Ter CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO I. Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "derogado": false,
-      "ultima_reforma": "2020-07-01",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 2,
       "reformas": [
-        "2020-07-01"
+        "2020-07-01",
+        "2026-11-13"
       ],
       "archivo": "cpf/427-ter.md"
     },
@@ -11566,15 +11595,16 @@
       "etiqueta": "Artículo 427 Quáter",
       "cita": "Artículo 427 Quáter CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO I. Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "derogado": false,
-      "ultima_reforma": "2020-07-01",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 2,
       "reformas": [
-        "2020-07-01"
+        "2020-07-01",
+        "2026-11-13"
       ],
       "archivo": "cpf/427-quater.md"
     },
@@ -11586,15 +11616,16 @@
       "etiqueta": "Artículo 427 Quinquies",
       "cita": "Artículo 427 Quinquies CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO I. Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos",
       "derogado": false,
-      "ultima_reforma": "2020-07-01",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 2,
       "reformas": [
-        "2020-07-01"
+        "2020-07-01",
+        "2026-11-13"
       ],
       "archivo": "cpf/427-quinquies.md"
     },
@@ -11606,17 +11637,38 @@
       "etiqueta": "Artículo 428.",
       "cita": "Artículo 428. CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO II. Disposiciones Generales",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Disposiciones Generales",
       "derogado": false,
-      "ultima_reforma": "1996-12-24",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 2,
       "reformas": [
-        "1996-12-24"
+        "1996-12-24",
+        "2026-11-13"
       ],
       "archivo": "cpf/428.md"
+    },
+    {
+      "clave": "428-bis",
+      "articulo": 428,
+      "letra": "",
+      "ordinal": "Bis",
+      "etiqueta": "Artículo 428 Bis",
+      "cita": "Artículo 428 Bis CPF",
+      "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
+      "capitulo": "CAPITULO II. Disposiciones Generales",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Disposiciones Generales",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "cpf/428-bis.md"
     },
     {
       "clave": "429",
@@ -11626,19 +11678,120 @@
       "etiqueta": "Artículo 429.",
       "cita": "Artículo 429. CPF",
       "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
-      "capitulo": "",
+      "capitulo": "CAPITULO II. Disposiciones Generales",
       "seccion": "",
       "epigrafe": "",
-      "contexto": "De los Delitos en Materia de Derechos de Autor",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Disposiciones Generales",
       "derogado": false,
-      "ultima_reforma": "2020-07-01",
-      "num_reformas": 3,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 4,
       "reformas": [
         "1996-12-24",
         "2010-06-28",
-        "2020-07-01"
+        "2020-07-01",
+        "2026-11-13"
       ],
       "archivo": "cpf/429.md"
+    },
+    {
+      "clave": "430",
+      "articulo": 430,
+      "letra": "",
+      "ordinal": "",
+      "etiqueta": "Artículo 430.",
+      "cita": "Artículo 430. CPF",
+      "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
+      "capitulo": "CAPITULO II. Disposiciones Generales",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Disposiciones Generales",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "cpf/430.md"
+    },
+    {
+      "clave": "431",
+      "articulo": 431,
+      "letra": "",
+      "ordinal": "",
+      "etiqueta": "Artículo 431.",
+      "cita": "Artículo 431. CPF",
+      "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
+      "capitulo": "CAPITULO II. Disposiciones Generales",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Disposiciones Generales",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "cpf/431.md"
+    },
+    {
+      "clave": "432",
+      "articulo": 432,
+      "letra": "",
+      "ordinal": "",
+      "etiqueta": "Artículo 432.",
+      "cita": "Artículo 432. CPF",
+      "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
+      "capitulo": "CAPITULO II. Disposiciones Generales",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Disposiciones Generales",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "cpf/432.md"
+    },
+    {
+      "clave": "433",
+      "articulo": 433,
+      "letra": "",
+      "ordinal": "",
+      "etiqueta": "Artículo 433.",
+      "cita": "Artículo 433. CPF",
+      "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
+      "capitulo": "CAPITULO II. Disposiciones Generales",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Disposiciones Generales",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "cpf/433.md"
+    },
+    {
+      "clave": "434",
+      "articulo": 434,
+      "letra": "",
+      "ordinal": "",
+      "etiqueta": "Artículo 434.",
+      "cita": "Artículo 434. CPF",
+      "titulo": "TITULO VIGESIMO SEXTO. De los Delitos en Materia de Derechos de Autor",
+      "capitulo": "CAPITULO II. Disposiciones Generales",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De los Delitos en Materia de Derechos de Autor · Disposiciones Generales",
+      "derogado": false,
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
+      "archivo": "cpf/434.md"
     }
   ]
 }

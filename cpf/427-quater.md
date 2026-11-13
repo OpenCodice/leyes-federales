@@ -1,5 +1,5 @@
 # Artículo 427 Quáter
 
-A quien, con fines de lucro, brinde u ofrezca servicios al público destinados principalmente a eludir una medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como los autores de cualquier obra protegida por derecho de autor o derecho conexo, se le impondrá de seis meses a seis años de prisión y de quinientos a mil días multa.
+A quien, a escala comercial, brinde u ofrezca servicios al público destinados principalmente a eludir una medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como los autores de cualquier obra protegida por derecho de autor o derecho conexo, se le impondrá de tres a siete años de prisión y de mil a diez mil días multa.
 
-_Artículo adicionado DOF 01-07-2020_
+_Artículo adicionado DOF 01-07-2020. Reformado DOF 13-11-2026_

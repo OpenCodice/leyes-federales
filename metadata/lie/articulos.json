@@ -4,8 +4,8 @@
   "sigla": "LIE",
   "tipo": "ley",
   "fuente": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf",
-  "version": "2024-05-27",
-  "num_articulos": 42,
+  "version": "2026-11-19",
+  "num_articulos": 47,
   "articulos": [
     {
       "clave": "001",
@@ -524,11 +524,12 @@
       "epigrafe": "",
       "contexto": "DE LA COMISION NACIONAL DE INVERSIONES EXTRANJERAS · De la Estructura de la Comisión",
       "derogado": false,
-      "ultima_reforma": "2024-05-27",
-      "num_reformas": 2,
+      "ultima_reforma": "2026-11-19",
+      "num_reformas": 3,
       "reformas": [
         "1996-12-24",
-        "2024-05-27"
+        "2024-05-27",
+        "2026-11-19"
       ],
       "archivo": "lie/023.md"
     },
@@ -603,10 +604,11 @@
       "epigrafe": "",
       "contexto": "DE LA COMISION NACIONAL DE INVERSIONES EXTRANJERAS · De las Atribuciones de la Comisión",
       "derogado": false,
-      "ultima_reforma": "1996-12-24",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-11-19",
+      "num_reformas": 2,
       "reformas": [
-        "1996-12-24"
+        "1996-12-24",
+        "2026-11-19"
       ],
       "archivo": "lie/027.md"
     },
@@ -623,9 +625,11 @@
       "epigrafe": "",
       "contexto": "DE LA COMISION NACIONAL DE INVERSIONES EXTRANJERAS · De la Operación de la Comisión",
       "derogado": false,
-      "ultima_reforma": null,
-      "num_reformas": 0,
-      "reformas": [],
+      "ultima_reforma": "2026-11-19",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-19"
+      ],
       "archivo": "lie/028.md"
     },
     {
@@ -641,9 +645,11 @@
       "epigrafe": "",
       "contexto": "DE LA COMISION NACIONAL DE INVERSIONES EXTRANJERAS · De la Operación de la Comisión",
       "derogado": false,
-      "ultima_reforma": null,
-      "num_reformas": 0,
-      "reformas": [],
+      "ultima_reforma": "2026-11-19",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-19"
+      ],
       "archivo": "lie/029.md"
     },
     {
@@ -658,11 +664,113 @@
       "seccion": "",
       "epigrafe": "",
       "contexto": "DE LA COMISION NACIONAL DE INVERSIONES EXTRANJERAS · De la Operación de la Comisión",
-      "derogado": false,
-      "ultima_reforma": null,
-      "num_reformas": 0,
-      "reformas": [],
+      "derogado": true,
+      "ultima_reforma": "2026-11-19",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-19"
+      ],
       "archivo": "lie/030.md"
+    },
+    {
+      "clave": "030-bis",
+      "articulo": 30,
+      "letra": "",
+      "ordinal": "Bis",
+      "etiqueta": "Artículo 30 Bis",
+      "cita": "Artículo 30 Bis LIE",
+      "titulo": "TITULO SEXTO BIS. DE LA SEGURIDAD NACIONAL EN LAS INVERSIONES EXTRANJERAS",
+      "capitulo": "Capítulo I. Inversiones extranjeras sujetas a escrutinio de seguridad nacional",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "DE LA SEGURIDAD NACIONAL EN LAS INVERSIONES EXTRANJERAS · Inversiones extranjeras sujetas a escrutinio de seguridad nacional",
+      "derogado": false,
+      "ultima_reforma": "2026-11-19",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-19"
+      ],
+      "archivo": "lie/030-bis.md"
+    },
+    {
+      "clave": "030-ter",
+      "articulo": 30,
+      "letra": "",
+      "ordinal": "Ter",
+      "etiqueta": "Artículo 30 Ter",
+      "cita": "Artículo 30 Ter LIE",
+      "titulo": "TITULO SEXTO BIS. DE LA SEGURIDAD NACIONAL EN LAS INVERSIONES EXTRANJERAS",
+      "capitulo": "Capítulo II. De la solicitud de autorización y resolución de la Comisión",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "DE LA SEGURIDAD NACIONAL EN LAS INVERSIONES EXTRANJERAS · De la solicitud de autorización y resolución de la Comisión",
+      "derogado": false,
+      "ultima_reforma": "2026-11-19",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-19"
+      ],
+      "archivo": "lie/030-ter.md"
+    },
+    {
+      "clave": "030-quater",
+      "articulo": 30,
+      "letra": "",
+      "ordinal": "Quater",
+      "etiqueta": "Artículo 30 Quater",
+      "cita": "Artículo 30 Quater LIE",
+      "titulo": "TITULO SEXTO BIS. DE LA SEGURIDAD NACIONAL EN LAS INVERSIONES EXTRANJERAS",
+      "capitulo": "Capítulo II. De la solicitud de autorización y resolución de la Comisión",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "DE LA SEGURIDAD NACIONAL EN LAS INVERSIONES EXTRANJERAS · De la solicitud de autorización y resolución de la Comisión",
+      "derogado": false,
+      "ultima_reforma": "2026-11-19",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-19"
+      ],
+      "archivo": "lie/030-quater.md"
+    },
+    {
+      "clave": "030-quinquies",
+      "articulo": 30,
+      "letra": "",
+      "ordinal": "Quinquies",
+      "etiqueta": "Artículo 30 Quinquies",
+      "cita": "Artículo 30 Quinquies LIE",
+      "titulo": "TITULO SEXTO BIS. DE LA SEGURIDAD NACIONAL EN LAS INVERSIONES EXTRANJERAS",
+      "capitulo": "Capítulo II. De la solicitud de autorización y resolución de la Comisión",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "DE LA SEGURIDAD NACIONAL EN LAS INVERSIONES EXTRANJERAS · De la solicitud de autorización y resolución de la Comisión",
+      "derogado": false,
+      "ultima_reforma": "2026-11-19",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-19"
+      ],
+      "archivo": "lie/030-quinquies.md"
+    },
+    {
+      "clave": "030-sexies",
+      "articulo": 30,
+      "letra": "",
+      "ordinal": "Sexies",
+      "etiqueta": "Artículo 30 Sexies",
+      "cita": "Artículo 30 Sexies LIE",
+      "titulo": "TITULO SEXTO BIS. DE LA SEGURIDAD NACIONAL EN LAS INVERSIONES EXTRANJERAS",
+      "capitulo": "Capítulo II. De la solicitud de autorización y resolución de la Comisión",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "DE LA SEGURIDAD NACIONAL EN LAS INVERSIONES EXTRANJERAS · De la solicitud de autorización y resolución de la Comisión",
+      "derogado": false,
+      "ultima_reforma": "2026-11-19",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-19"
+      ],
+      "archivo": "lie/030-sexies.md"
     },
     {
       "clave": "031",
@@ -808,9 +916,11 @@
       "epigrafe": "",
       "contexto": "DE LAS SANCIONES",
       "derogado": false,
-      "ultima_reforma": null,
-      "num_reformas": 0,
-      "reformas": [],
+      "ultima_reforma": "2026-11-19",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-19"
+      ],
       "archivo": "lie/038.md"
     },
     {

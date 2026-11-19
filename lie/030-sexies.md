@@ -1,0 +1,5 @@
+# Artículo 30 Sexies
+
+Las personas integrantes de la Comisión al tratar asuntos en materia de seguridad nacional no podrán abstenerse de votar en la sesión respectiva, por lo que deberán pronunciarse en sentido favorable o en contra. Los acuerdos en sesiones donde se traten temas de seguridad nacional serán tomados por la mayoría de las personas integrantes de la Comisión.
+
+_Artículo adicionado DOF 19-11-2026_

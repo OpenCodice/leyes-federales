@@ -2258,9 +2258,11 @@
       "epigrafe": "",
       "contexto": "DE LA CONCILIACIÓN Y EL ARBITRAJE EN LA AGROINDUSTRIA DE LA CAÑA DE AZÚCAR · Del Arbitraje",
       "derogado": false,
-      "ultima_reforma": null,
-      "num_reformas": 0,
-      "reformas": [],
+      "ultima_reforma": "2007-12-07",
+      "num_reformas": 1,
+      "reformas": [
+        "2007-12-07"
+      ],
       "archivo": "ldsca/125.md"
     },
     {
@@ -2273,8 +2275,8 @@
       "titulo": "TITULO SEXTO. DE LA CONCILIACIÓN Y EL ARBITRAJE EN LA AGROINDUSTRIA DE LA CAÑA DE AZÚCAR",
       "capitulo": "CAPITULO III. Del Arbitraje",
       "seccion": "",
-      "epigrafe": "Las partes deberán cumplir con las resoluciones que dicte la Junta Permanente, una vez que causen estado.]",
-      "contexto": "DE LA CONCILIACIÓN Y EL ARBITRAJE EN LA AGROINDUSTRIA DE LA CAÑA DE AZÚCAR · Del Arbitraje · Las partes deberán cumplir con las resoluciones que dicte la Junta Permanente, una vez que causen estado.]",
+      "epigrafe": "",
+      "contexto": "DE LA CONCILIACIÓN Y EL ARBITRAJE EN LA AGROINDUSTRIA DE LA CAÑA DE AZÚCAR · Del Arbitraje",
       "derogado": false,
       "ultima_reforma": null,
       "num_reformas": 0,

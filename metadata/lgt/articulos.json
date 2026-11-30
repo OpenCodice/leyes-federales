@@ -4,7 +4,7 @@
   "sigla": "LGT",
   "tipo": "ley",
   "fuente": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf",
-  "version": "2025-11-14",
+  "version": "2026-11-13",
   "num_articulos": 73,
   "articulos": [
     {
@@ -1127,9 +1127,11 @@
       "epigrafe": "",
       "contexto": "De los Aspectos Operativos · De los Derechos y Obligaciones de los Prestadores de Servicios Turísticos",
       "derogado": false,
-      "ultima_reforma": null,
-      "num_reformas": 0,
-      "reformas": [],
+      "ultima_reforma": "2026-11-13",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-11-13"
+      ],
       "archivo": "lgt/058.md"
     },
     {

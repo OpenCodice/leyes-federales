@@ -69,8 +69,8 @@
       "etiqueta": "Código Penal Federal",
       "sigla": "CPF",
       "tipo": "ley",
-      "num_articulos": 556,
-      "version": "2026-03-13"
+      "num_articulos": 563,
+      "version": "2026-11-13"
     },
     {
       "clave": "egdf",
@@ -126,7 +126,7 @@
       "sigla": "L. Aduanera",
       "tipo": "ley",
       "num_articulos": 277,
-      "version": "2025-11-19"
+      "version": "2026-10-23"
     },
     {
       "clave": "laem",
@@ -693,7 +693,7 @@
       "etiqueta": "Ley Federal de Derechos",
       "sigla": "LFD",
       "tipo": "ley",
-      "num_articulos": 782,
+      "num_articulos": 785,
       "version": "2025-11-07"
     },
     {
@@ -917,8 +917,8 @@
       "etiqueta": "Ley Federal de Protección a la Propiedad Industrial",
       "sigla": "LFPPI",
       "tipo": "ley",
-      "num_articulos": 421,
-      "version": "2026-04-03"
+      "num_articulos": 427,
+      "version": "2026-11-13"
     },
     {
       "clave": "lfppipp",
@@ -1510,7 +1510,7 @@
       "sigla": "LGT",
       "tipo": "ley",
       "num_articulos": 73,
-      "version": "2025-11-14"
+      "version": "2026-11-13"
     },
     {
       "clave": "lgtaip",
@@ -1573,8 +1573,8 @@
       "etiqueta": "Ley de Inversión Extranjera",
       "sigla": "LIE",
       "tipo": "ley",
-      "num_articulos": 42,
-      "version": "2024-05-27"
+      "num_articulos": 47,
+      "version": "2026-11-19"
     },
     {
       "clave": "lieps",

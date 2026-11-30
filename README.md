@@ -45,12 +45,12 @@ que no queda fiel al PDF no se publica: aparece abajo con el motivo.
 | Código Militar de Procedimientos Penales | [`cmpp/`](cmpp/) | 452 | 2025-11-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/CMPP.pdf) |
 | Código Nacional de Procedimientos Civiles y Familiares | [`cnpcf/`](cnpcf/) | 1191 | 2026-01-15 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPCF.pdf) |
 | Código Nacional de Procedimientos Penales | [`cnpp/`](cnpp/) | 490 | 2025-11-28 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPP.pdf) |
-| Código Penal Federal | [`cpf/`](cpf/) | 556 | 2026-03-13 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf) |
+| Código Penal Federal | [`cpf/`](cpf/) | 563 | 2026-11-13 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf) |
 | Código de Comercio | [`ccom/`](ccom/) | 1641 | 2025-11-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/CCom.pdf) |
 | Código de Justicia Militar | [`cjm/`](cjm/) | 954 | 2025-07-16 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/CJM.pdf) |
 | Estatuto de Gobierno del Distrito Federal | [`egdf/`](egdf/) | 145 | 2014-06-27 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/10_270614.pdf) |
 | Impuesto sobre Servicios Expresamente Declarados de Interés Público por Ley, en los que Intervengan Empresas Concesionarias de Bienes del Dominio Directo de la Nación (LEY que establece, reforma y adiciona las disposiciones relativas a diversos impuestos) | [`lisipl/`](lisipl/) | 7 | 1968-12-31 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/79.pdf) |
-| Ley Aduanera | [`ladua/`](ladua/) | 277 | 2025-11-19 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf) |
+| Ley Aduanera | [`ladua/`](ladua/) | 277 | 2026-10-23 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf) |
 | Ley Agraria | [`lagra/`](lagra/) | 201 | 2025-11-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LAgra.pdf) |
 | Ley Federal contra la Delincuencia Organizada | [`lfcdo/`](lfcdo/) | 57 | 2025-11-28 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCDO.pdf) |
 | Ley Federal de Armas de Fuego y Explosivos | [`lfafe/`](lfafe/) | 125 | 2025-05-29 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFAFE.pdf) |
@@ -69,7 +69,7 @@ que no queda fiel al PDF no se publica: aparece abajo con el motivo.
 | Ley Federal de Presupuesto y Responsabilidad Hacendaria | [`lfprh/`](lfprh/) | 124 | 2026-04-09 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPRH.pdf) |
 | Ley Federal de Procedimiento Administrativo | [`lfpa/`](lfpa/) | 119 | 2025-11-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPA.pdf) |
 | Ley Federal de Procedimiento Contencioso Administrativo | [`lfpca/`](lfpca/) | 135 | 2026-06-09 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPCA.pdf) |
-| Ley Federal de Protección a la Propiedad Industrial | [`lfppi/`](lfppi/) | 421 | 2026-04-03 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf) |
+| Ley Federal de Protección a la Propiedad Industrial | [`lfppi/`](lfppi/) | 427 | 2026-11-13 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf) |
 | Ley Federal de Protección al Consumidor | [`lfpc/`](lfpc/) | 190 | 2025-12-12 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf) |
 | Ley Federal de Protección de Datos Personales en Posesión de los Particulares | [`lfpdppp/`](lfpdppp/) | 64 | 2025-11-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf) |
 | Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comunidades Indígenas y Afromexicanas | [`lfppcpcia/`](lfppcpcia/) | 75 | 2025-11-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPCPCIA.pdf) |
@@ -132,7 +132,7 @@ que no queda fiel al PDF no se publica: aparece abajo con el motivo.
 | Ley General de Sociedades Cooperativas | [`lgsc/`](lgsc/) | 123 | 2025-04-16 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSC.pdf) |
 | Ley General de Sociedades Mercantiles | [`lgsm/`](lgsm/) | 277 | 2023-10-20 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSM.pdf) |
 | Ley General de Transparencia y Acceso a la Información Pública | [`lgtaip/`](lgtaip/) | 216 | 2025-03-20 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTAIP.pdf) |
-| Ley General de Turismo | [`lgt/`](lgt/) | 73 | 2025-11-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf) |
+| Ley General de Turismo | [`lgt/`](lgt/) | 73 | 2026-11-13 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf) |
 | Ley General de Títulos y Operaciones de Crédito | [`lgtoc/`](lgtoc/) | 463 | 2024-03-26 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTOC.pdf) |
 | Ley General de Vida Silvestre | [`lgvs/`](lgvs/) | 143 | 2025-07-16 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGVS.pdf) |
 | Ley General de Víctimas | [`lgv/`](lgv/) | 202 | 2024-04-01 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGV.pdf) |
@@ -252,7 +252,7 @@ que no queda fiel al PDF no se publica: aparece abajo con el motivo.
 | Ley de Ingresos sobre Hidrocarburos | [`lish/`](lish/) | 64 | 2025-03-18 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LIH.pdf) |
 | Ley de Instituciones de Crédito | [`lic/`](lic/) | 492 | 2025-11-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf) |
 | Ley de Instituciones de Seguros y de Fianzas | [`lisf/`](lisf/) | 510 | 2025-11-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LISF.pdf) |
-| Ley de Inversión Extranjera | [`lie/`](lie/) | 42 | 2024-05-27 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf) |
+| Ley de Inversión Extranjera | [`lie/`](lie/) | 47 | 2026-11-19 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf) |
 | Ley de Migración | [`lmigra/`](lmigra/) | 162 | 2026-01-15 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf) |
 | Ley de Minería | [`lmin/`](lmin/) | 79 | 2023-05-08 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LMin.pdf) |
 | Ley de Nacionalidad | [`lnac/`](lnac/) | 37 | 2012-04-23 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/53.pdf) |
@@ -377,6 +377,7 @@ cuando cambia su PDF o el extractor.
 |---|---|---|
 | Ley Federal de Producción, Certificación y Comercio de Semillas | La marca de agua girada del PDF deja letras sueltas dentro del texto de varios artículos. | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPCCS_110518.pdf) |
 | Ley de los Impuestos Generales de Importación y de Exportación | La tarifa del artículo 1o. es una tabla de varias columnas; en texto plano las columnas se mezclan a media descripción. | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LIGIE_2022.pdf) |
+| Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027 | La revisión completa contra el PDF encontró defectos de extracción: 003: párrafos partidos a media frase: «…se incluye en el Anexo» / «5.A, de este Decreto…» (fracc. VI) y «…del artículo 2o.» / «de la Constitución Pol… | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2027.pdf) |
 
 <!-- EXCLUIDAS:FIN -->
 

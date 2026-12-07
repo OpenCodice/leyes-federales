@@ -693,8 +693,8 @@
       "etiqueta": "Ley Federal de Derechos",
       "sigla": "LFD",
       "tipo": "ley",
-      "num_articulos": 785,
-      "version": "2025-11-07"
+      "num_articulos": 787,
+      "version": "2026-11-13"
     },
     {
       "clave": "lfda",
@@ -1685,8 +1685,8 @@
       "etiqueta": "Ley del Impuesto sobre la Renta",
       "sigla": "LISR",
       "tipo": "ley",
-      "num_articulos": 236,
-      "version": "2024-04-01"
+      "num_articulos": 242,
+      "version": "2026-11-13"
     },
     {
       "clave": "lissfam",

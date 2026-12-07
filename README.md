@@ -62,7 +62,7 @@ que no queda fiel al PDF no se publica: aparece abajo con el motivo.
 | Ley Federal de Correduría Pública | [`lfcp/`](lfcp/) | 23 | 2012-04-09 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/105.pdf) |
 | Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas | [`lfdeapd/`](lfdeapd/) | 33 | 2024-04-01 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDEAPD.pdf) |
 | Ley Federal de Defensoría Pública | [`lfdefp/`](lfdefp/) | 42 | 2024-04-01 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDefP.pdf) |
-| Ley Federal de Derechos | [`lfd/`](lfd/) | 785 | 2025-11-07 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf) |
+| Ley Federal de Derechos | [`lfd/`](lfd/) | 787 | 2026-11-13 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf) |
 | Ley Federal de Deuda Pública | [`lgdp/`](lgdp/) | 32 | 2018-01-30 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/136_300118.pdf) |
 | Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil | [`lffaosc/`](lffaosc/) | 32 | 2024-04-01 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFFAOSC.pdf) |
 | Ley Federal de Juegos y Sorteos | [`lfjs/`](lfjs/) | 17 | 1947-12-31 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/109.pdf) |
@@ -301,7 +301,7 @@ que no queda fiel al PDF no se publica: aparece abajo con el motivo.
 | Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | [`lfmped/`](lfmped/) | 25 | 2025-03-18 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFMPED.pdf) |
 | Ley del Impuesto Especial sobre Producción y Servicios | [`lieps/`](lieps/) | 68 | 2025-11-07 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LIEPS.pdf) |
 | Ley del Impuesto al Valor Agregado | [`liva/`](liva/) | 80 | 2021-11-12 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf) |
-| Ley del Impuesto sobre la Renta | [`lisr/`](lisr/) | 236 | 2024-04-01 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf) |
+| Ley del Impuesto sobre la Renta | [`lisr/`](lisr/) | 242 | 2026-11-13 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf) |
 | Ley del Instituto Mexicano de la Juventud | [`limj/`](limj/) | 20 | 2024-04-01 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LIMJ.pdf) |
 | Ley del Instituto Nacional de los Pueblos Indígenas | [`linpi/`](linpi/) | 29 | 2023-12-29 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LINPI.pdf) |
 | Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas | [`lissfam/`](lissfam/) | 231 | 2025-11-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LISSFAM.pdf) |
@@ -377,7 +377,7 @@ cuando cambia su PDF o el extractor.
 |---|---|---|
 | Ley Federal de Producción, Certificación y Comercio de Semillas | La marca de agua girada del PDF deja letras sueltas dentro del texto de varios artículos. | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPCCS_110518.pdf) |
 | Ley de los Impuestos Generales de Importación y de Exportación | La tarifa del artículo 1o. es una tabla de varias columnas; en texto plano las columnas se mezclan a media descripción. | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LIGIE_2022.pdf) |
-| Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027 | La revisión completa contra el PDF encontró defectos de extracción: 003: párrafos partidos a media frase: «…se incluye en el Anexo» / «5.A, de este Decreto…» (fracc. VI) y «…del artículo 2o.» / «de la Constitución Pol… | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2027.pdf) |
+| Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027 | La revisión completa contra el PDF encontró defectos de extracción: 001: párrafo partido tras «…y en este Presupuesto de Egresos.»: «Para el caso de la información financiera…» es continuación en el PDF (el PDF muestr… | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2027.pdf) |
 
 <!-- EXCLUIDAS:FIN -->
 

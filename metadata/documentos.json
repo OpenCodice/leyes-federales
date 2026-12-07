@@ -2513,6 +2513,14 @@
       "version": null
     },
     {
+      "clave": "pef-2027",
+      "etiqueta": "Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027",
+      "sigla": "PEF_2027",
+      "tipo": "ley",
+      "num_articulos": 41,
+      "version": null
+    },
+    {
       "clave": "rcff",
       "etiqueta": "Reglamento del Código Fiscal de la Federación",
       "sigla": "RCFF",

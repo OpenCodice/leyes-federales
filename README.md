@@ -353,6 +353,7 @@ que no queda fiel al PDF no se publica: aparece abajo con el motivo.
 | Ley sobre la Celebración de Tratados | [`lsct/`](lsct/) | 11 | 2025-11-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LSCT.pdf) |
 | Ordenanza General de la Armada | [`oga/`](oga/) | 1868 | 2000-10-19 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/218.pdf) |
 | Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2026 | [`pef-2026/`](pef-2026/) | 39 | — | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf) |
+| Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027 | [`pef-2027/`](pef-2027/) | 41 | — | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2027.pdf) |
 | Reglamento Interior del Servicio de Administración Tributaria | [`risat/`](risat/) | 56 | 2021-12-21 | [PDF](https://wwwmat.sat.gob.mx/cs/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1461176458878&ssbinary=true) |
 | Reglamento de la Cámara de Diputados | [`reg-diputados/`](reg-diputados/) | 323 | 2025-05-07 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/Reg_Diputados.pdf) |
 | Reglamento de la LFPIORPI | [`rlfpiorpi/`](rlfpiorpi/) | 70 | 2026-03-27 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFPIORPI.pdf) |
@@ -377,7 +378,6 @@ cuando cambia su PDF o el extractor.
 |---|---|---|
 | Ley Federal de Producción, Certificación y Comercio de Semillas | La marca de agua girada del PDF deja letras sueltas dentro del texto de varios artículos. | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPCCS_110518.pdf) |
 | Ley de los Impuestos Generales de Importación y de Exportación | La tarifa del artículo 1o. es una tabla de varias columnas; en texto plano las columnas se mezclan a media descripción. | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LIGIE_2022.pdf) |
-| Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027 | La revisión completa contra el PDF encontró defectos de extracción: 001: párrafo partido tras «…y en este Presupuesto de Egresos.»: «Para el caso de la información financiera…» es continuación en el PDF (el PDF muestr… | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2027.pdf) |
 
 <!-- EXCLUIDAS:FIN -->
 

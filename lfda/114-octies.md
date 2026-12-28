@@ -4,9 +4,17 @@ Los Proveedores de Servicios de Internet no serán responsables por los daños y
 
 I. Los Proveedores de Acceso a Internet no serán responsables de las infracciones, así como de los datos, información, materiales y contenidos que se transmitan o almacenen en sus sistemas o redes controladas u operadas por ellos o en su representación cuando:
 
-a) No inicien la cadena de transmisión de los materiales o contenidos ni seleccionen los materiales o contenidos de la transmisión y los destinatarios, y
+a) No inicien la cadena de transmisión de los materiales o contenidos ni seleccionen los materiales o contenidos de la transmisión y los destinatarios;
 
-b) Incluyan y no interfieran con medidas tecnológicas efectivas estándar, que protegen o identifican material protegido por esta Ley, que se desarrollan a través de un proceso abierto y voluntario por un amplio consenso de titulares de derecho de autor y proveedores de servicios, que están disponibles de manera razonable y no discriminatoria, y que no imponen costos sustanciales a los proveedores de servicios o cargas sustanciales en sus sistemas de redes.
+_Inciso reformado DOF 18-12-2026_
+
+b) Incluyan y no interfieran con medidas tecnológicas efectivas estándar, que protegen o identifican material protegido por esta Ley, que se desarrollan a través de un proceso abierto y voluntario por un amplio consenso de titulares de derecho de autor y proveedores de servicios, que están disponibles de manera razonable y no discriminatoria, y que no imponen costos sustanciales a los proveedores de servicios o cargas sustanciales en sus sistemas de redes, y
+
+_Inciso reformado DOF 18-12-2026_
+
+c) Cuenten con una política para la terminación de la provisión del servicio a infractores reincidentes, la cual deberá hacerse del conocimiento público de sus usuarios mediante su publicación permanente en el sitio de Internet del proveedor, así como su incorporación a los términos y condiciones de la prestación del servicio. Dicha política deberá contener mecanismos mínimos de notificación al usuario.
+
+_Inciso adicionado DOF 18-12-2026_
 
 II. Los Proveedores de Servicios en Línea no serán responsables de las infracciones, así como de los datos, información, materiales y contenido que se encuentren almacenados o se transmitan o comuniquen a través de sus sistemas o redes controlados u operadas por ellos o en su representación, y en los casos que direccionen o vinculen a usuarios a un sitio en línea, cuando:
 

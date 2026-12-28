@@ -4,8 +4,8 @@
   "sigla": "LFDA",
   "tipo": "ley",
   "fuente": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
-  "version": "2026-05-14",
-  "num_articulos": 259,
+  "version": "2026-12-18",
+  "num_articulos": 261,
   "articulos": [
     {
       "clave": "001",
@@ -2318,12 +2318,33 @@
       "epigrafe": "",
       "contexto": "De la Protección al Derecho de Autor · De las Medidas Tecnológicas de Protección, la Información sobre la Gestión de Derechos y los Proveedores de Servicios de Internet",
       "derogado": false,
-      "ultima_reforma": "2020-07-01",
-      "num_reformas": 1,
+      "ultima_reforma": "2026-12-18",
+      "num_reformas": 2,
       "reformas": [
-        "2020-07-01"
+        "2020-07-01",
+        "2026-12-18"
       ],
       "archivo": "lfda/114-octies.md"
+    },
+    {
+      "clave": "114-nonies",
+      "articulo": 114,
+      "letra": "",
+      "ordinal": "Nonies",
+      "etiqueta": "Artículo 114 Nonies",
+      "cita": "Artículo 114 Nonies LFDA",
+      "titulo": "TITULO IV. De la Protección al Derecho de Autor",
+      "capitulo": "Capítulo V. De las Medidas Tecnológicas de Protección, la Información sobre la Gestión de Derechos y los Proveedores de Servicios de Internet",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De la Protección al Derecho de Autor · De las Medidas Tecnológicas de Protección, la Información sobre la Gestión de Derechos y los Proveedores de Servicios de Internet",
+      "derogado": false,
+      "ultima_reforma": "2026-12-18",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-12-18"
+      ],
+      "archivo": "lfda/114-nonies.md"
     },
     {
       "clave": "115",
@@ -4734,6 +4755,26 @@
         "2020-07-01"
       ],
       "archivo": "lfda/232-sexies.md"
+    },
+    {
+      "clave": "232-septies",
+      "articulo": 232,
+      "letra": "",
+      "ordinal": "Septies",
+      "etiqueta": "Artículo 232 Septies",
+      "cita": "Artículo 232 Septies LFDA",
+      "titulo": "TITULO XII. De los Procedimientos Administrativos",
+      "capitulo": "Capítulo II. De las Infracciones en Materia de Comercio",
+      "seccion": "",
+      "epigrafe": "",
+      "contexto": "De los Procedimientos Administrativos · De las Infracciones en Materia de Comercio",
+      "derogado": false,
+      "ultima_reforma": "2026-12-18",
+      "num_reformas": 1,
+      "reformas": [
+        "2026-12-18"
+      ],
+      "archivo": "lfda/232-septies.md"
     },
     {
       "clave": "233",

@@ -86,7 +86,7 @@ que no queda fiel al PDF no se publica: aparece abajo con el motivo.
 | Ley Federal de las Entidades Paraestatales | [`lfep/`](lfep/) | 69 | 2025-07-16 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFEP.pdf) |
 | Ley Federal de los Derechos del Contribuyente | [`lfdc/`](lfdc/) | 24 | 2005-06-23 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDC.pdf) |
 | Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional | [`lftse/`](lftse/) | 177 | 2026-01-15 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFTSE.pdf) |
-| Ley Federal del Derecho de Autor | [`lfda/`](lfda/) | 259 | 2026-05-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf) |
+| Ley Federal del Derecho de Autor | [`lfda/`](lfda/) | 261 | 2026-12-18 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf) |
 | Ley Federal del Impuesto sobre Automóviles Nuevos | [`lfisan/`](lfisan/) | 14 | 2021-11-12 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFISAN.pdf) |
 | Ley Federal del Mar | [`lfm/`](lfm/) | 65 | 1986-01-08 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/124.pdf) |
 | Ley Federal del Trabajo | [`lft/`](lft/) | 1265 | 2026-05-14 | [PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf) |
